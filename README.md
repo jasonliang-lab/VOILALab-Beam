@@ -4,6 +4,8 @@
 
 Current version: **v5.0**
 
+<img width="2796" height="1660" alt="image" src="https://github.com/user-attachments/assets/53fe29c5-824d-48ce-a48f-54bda99b3751" />
+
 ## Features
 
 - Live beam image with a micrometer grid and center markers
