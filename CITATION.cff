@@ -10,6 +10,7 @@ authors:
     given-names: "Yuanlong"
   - family-names: "Meng"
     given-names: "Guanghan"
+    affiliation: "Herbert Wertheim School of Optometry and Vision Science, University of California, Berkeley"
 version: "5.0"
 date-released: "2026-11-10"
 license: MIT
