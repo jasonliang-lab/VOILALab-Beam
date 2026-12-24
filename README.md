@@ -187,6 +187,6 @@ MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
-Jason Liang, Yuanlong Zhao, and Guanghan Meng
-Developed in the VOILA Lab (PI: Dr. Guanghan Meng), Herbert Wertheim School of Optometry and Vision Science, University of California, Berkeley
+Jason Liang, Yuanlong Zhao, and Guanghan Meng<br>
+Developed in the VOILA Lab (PI: Dr. Guanghan Meng), Herbert Wertheim School of Optometry and Vision Science, University of California, Berkeley<br>
 Contact: jason.liang2@howardcc.edu
