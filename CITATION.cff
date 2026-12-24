@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "VOILALab Beam"
+abstract: "Open-source software that turns scientific cameras into laser beam profilers."
+type: software
+authors:
+  - family-names: "Liang"
+    given-names: "Jason"
+  - family-names: "Zhao"
+    given-names: "Yuanlong"
+  - family-names: "Meng"
+    given-names: "Guanghan"
+version: "5.0"
+date-released: "2026-11-10"
+license: MIT
+repository-code: "https://github.com/jasonliang-lab/VOILALab-Beam"
+keywords:
+  - beam profiler
+  - laser
+  - optics
+  - ISO 11146
