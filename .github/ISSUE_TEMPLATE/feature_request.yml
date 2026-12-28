@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a new feature or improvement
+title: "[Feature] "
+labels: ["enhancement"]
+assignees: ["jasonliang-lab"]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like VOILALab Beam to do?
+      description: A description of the feature or improvement.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why would it be useful?
+      description: For example, a measurement you need, a camera you use, or a step that is slow or confusing.
+  - type: textarea
+    attributes:
+      label: How do you imagine it working? (optional)
+  - type: textarea
+    attributes:
+      label: Anything else?
+      description: Screenshots, examples, or related.
